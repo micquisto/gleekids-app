@@ -2300,3 +2300,47 @@ footer {
     linear-gradient(90deg, transparent 0 7px, rgba(255, 255, 255, 0.42) 7px 9px, transparent 9px 16px),
     rgba(189, 221, 126, 0.76);
 }
+
+/* Page-builder generic blocks -------------------------------------------- */
+.richtext-block {
+  max-width: 760px;
+}
+
+.richtext-block.is-center {
+  max-width: 820px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.richtext-block h2 {
+  margin: 0.4rem 0 0.6rem;
+}
+
+.richtext-block p {
+  color: var(--muted, #4a5568);
+  line-height: 1.7;
+}
+
+.cta-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding: 2rem 2.25rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #1fa7c4, #f45aac);
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(31, 42, 68, 0.18);
+}
+
+.cta-banner h2 {
+  margin: 0 0 0.35rem;
+  color: #fff;
+}
+
+.cta-banner p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 52ch;
+}
